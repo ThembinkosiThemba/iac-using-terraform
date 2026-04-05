@@ -1,4 +1,4 @@
-# Cloud-Native Go API with Terraform IaC
+# Terraform IaC
 
 This project demonstrates how to package a Go API and manage its deployment lifecycle using Terraform.
 
